@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.tanbopiao/tiangang-hu",
+  "title": "天罡壶 淬炼熔炉",
+  "description": "Refinement crucible MCP: multi-pass refinement with full provenance. Pure stdlib, zero deps.",
+  "version": "0.1.0",
+  "websiteUrl": "https://github.com/tanbopiao/tiangang-hu",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "tiangang-hu",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/tanbopiao/tiangang-hu",
+    "source": "github"
+  }
+}

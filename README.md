@@ -1,6 +1,37 @@
+<!-- mcp-name: io.github.tanbopiao/tiangang-hu -->
 # 天罡壶 · 淬炼熔炉 · tiangang-hu
 
 > 铭文：天罡炼物，粗进精出
+
+## English
+
+**tiangang-hu** is a lightweight MCP (Model Context Protocol) server from the Daotong tool family. 粗料入壶，N 轮淬炼按规去杂，精料出壶，淬炼留痕可溯。 Pure Python standard library, zero dependencies, stdio transport.
+
+### Install
+
+```bash
+pip install tiangang-hu
+```
+
+### Run as MCP server (stdio)
+
+```bash
+tiangang-hu-mcp
+```
+
+### Use as a library
+
+```python
+from tiangang_hu.core import load, refine, pour
+```
+
+### Tools
+
+| Tool | Input | Output |
+| --- | --- | --- |
+| `load` | raw material | crucible state |
+| `refine` | rule | one pass, provenance kept |
+| `pour` | — | refined output with history |
 
 ## 逻辑本体
 
