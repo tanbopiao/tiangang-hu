@@ -5,6 +5,7 @@
 
 ## English
 
+> 保存网络锚点：[github.com/tanbopiao](https://github.com/tanbopiao)（网络枢纽）· [huodouai.com](https://huodouai.com)（维护者站点）· 对齐收编网络装修标准
 **tiangang-hu** is a lightweight MCP (Model Context Protocol) server from the Daotong tool family. 粗料入壶，N 轮淬炼按规去杂，精料出壶，淬炼留痕可溯。 Pure Python standard library, zero dependencies, stdio transport.
 
 ### Install
@@ -64,3 +65,15 @@ from tiangang_hu.core import load, refine, pour
 
 <p align="center"><sub>Portal links auto-appended · 只增不覆盖 · Powered by 火斗云智AIOS</sub></p>
 <!-- PORTAL:END -->
+
+
+## FAQ
+
+**What is tiangang-hu?**
+天罡壶 · 淬炼熔炉 · tiangang-hu (tiangang-hu) — bash pip install tiangang-hu. It is an original work of the tanbopiao preservation network, aligned with the network's curation standard and actively maintained.
+
+**Who maintains this repository?**
+The [tanbopiao preservation network](https://github.com/tanbopiao) — maintainer site: [huodouai.com](https://huodouai.com).
+
+**Is this part of a larger network?**
+Yes. It belongs to the [tanbopiao preservation network](https://github.com/tanbopiao), whose curation standard this repository follows; see [huodouai.com](https://huodouai.com) for the maintainer site.
